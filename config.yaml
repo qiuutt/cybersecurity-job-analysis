@@ -1,0 +1,61 @@
+crawler:
+  user_agent: 'JDSurveyBot/1.0 (course-research; contact: student@csust.edu.cn)'
+  default_delay_seconds: 1.5
+  max_retries: 2
+  retry_backoff_seconds: 3
+  timeout_seconds: 20
+  respect_robots: true
+  max_listing_pages: 90
+  max_detail_pages: 330
+  target_keyword_docs: 240
+target:
+  site: https://m.zhaopin.com
+  cities:
+  - beijing
+  - shanghai
+  - guangzhou
+  - shenzhen
+  - hangzhou
+  - chengdu
+  - wuhan
+  - nanjing
+  - changsha
+  - xian
+  - suzhou
+  - tianjin
+  - zhengzhou
+  - hefei
+  - jinan
+  - qingdao
+  - chongqing
+  - xiamen
+  - fuzhou
+  - dongguan
+  - wuxi
+  - ningbo
+  roles:
+  - wangluogongchengshi
+  - wangluoanquan
+  - wangluoyunwei
+  - xitonganquan
+keyword_filter:
+  title_keywords:
+  - 网络
+  - 安全
+  - 渗透
+  - 攻防
+  - 等保
+  - 信息安全
+  - 数据安全
+  - 安全运维
+  - 安全服务
+  - 应急
+  - 红队
+  - 蓝队
+  - SOC
+  - 运维
+  - 网络工程
+  - 弱电
+  - 数通
+  - 网络运维
+  min_text_chars: 80

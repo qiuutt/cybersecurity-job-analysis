@@ -1,0 +1,21 @@
+{
+  "generated_at": "2026-12-09 16:13:11",
+  "target_site": "https://m.zhaopin.com",
+  "listing_pages_planned": 88,
+  "candidates": 557,
+  "detail_pages_fetched": 282,
+  "documents_kept": 240,
+  "requests": 370,
+  "cache_hits": 0,
+  "robots_denied": 0,
+  "errors": 0,
+  "crawl_delay_seconds": 1.5,
+  "user_agent": "JDSurveyBot/1.0 (course-research; contact: student@csust.edu.cn)",
+  "robots_snapshots": {
+    "m.zhaopin.com": {
+      "fetched_at": "2026-12-09 16:03:01",
+      "status": 200,
+      "sha256": "6464bffbe2c81a7f473c7dd19166930aa34cbc9d4af0c2120464b30b94af0cb6"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+DATA LICENSE / 数据许可
+
+data/processed/publish/jd_public.jsonl 及基于其生成的统计结果、图表：
+  Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)
+  仅限教学与学术研究使用，禁止商用；二次分发须保留来源与匿名化处理。
+  原文著作权归原发布平台与招聘企业所有。
+
+data/raw/ 下的原始抓取数据不入库（.gitignore 已排除），仅在本地复现时生成。

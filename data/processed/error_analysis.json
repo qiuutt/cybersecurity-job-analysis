@@ -1,0 +1,104 @@
+{
+  "type_counts": [
+    [
+      "B 漏抽（词表内表述存在）",
+      119
+    ],
+    [
+      "D 过度推断（原文无该技能）",
+      58
+    ],
+    [
+      "E 单值错误:job_family",
+      9
+    ],
+    [
+      "E 单值错误:edu_min",
+      9
+    ],
+    [
+      "E 单值错误:level",
+      7
+    ],
+    [
+      "F 格式错误",
+      7
+    ],
+    [
+      "C 表述分歧（隐含/上位概念）",
+      4
+    ],
+    [
+      "E 单值错误:exp_years",
+      2
+    ],
+    [
+      "A1 原文有提及但标注未采信",
+      1
+    ]
+  ],
+  "examples": [
+    {
+      "doc_id": "c49e7fd1eacef30ad087eaded6b7b10f",
+      "type": "D",
+      "skill": "TCP/IP"
+    },
+    {
+      "doc_id": "c49e7fd1eacef30ad087eaded6b7b10f",
+      "type": "D",
+      "skill": "日志分析"
+    },
+    {
+      "doc_id": "c49e7fd1eacef30ad087eaded6b7b10f",
+      "type": "D",
+      "skill": "Linux"
+    },
+    {
+      "doc_id": "c49e7fd1eacef30ad087eaded6b7b10f",
+      "type": "D",
+      "skill": "态势感知"
+    },
+    {
+      "doc_id": "c49e7fd1eacef30ad087eaded6b7b10f",
+      "type": "D",
+      "skill": "防火墙"
+    },
+    {
+      "doc_id": "c49e7fd1eacef30ad087eaded6b7b10f",
+      "type": "D",
+      "skill": "等保2.0"
+    },
+    {
+      "doc_id": "c49e7fd1eacef30ad087eaded6b7b10f",
+      "type": "D",
+      "skill": "WAF"
+    },
+    {
+      "doc_id": "59c6228b02923053d858f706b7316e71",
+      "type": "D",
+      "skill": "华为/华三设备"
+    },
+    {
+      "doc_id": "59c6228b02923053d858f706b7316e71",
+      "type": "D",
+      "skill": "路由交换"
+    },
+    {
+      "doc_id": "59c6228b02923053d858f706b7316e71",
+      "type": "D",
+      "skill": "TCP/IP"
+    },
+    {
+      "doc_id": "fe3b2ce4574ae451e616bf1674e6be6a",
+      "type": "D",
+      "skill": "等保2.0"
+    },
+    {
+      "doc_id": "8ff7098cc52d97bf23c297c110756112",
+      "type": "D",
+      "skill": "TCP/IP"
+    }
+  ],
+  "n_gold": 35,
+  "n_llm_ok": 65
+}

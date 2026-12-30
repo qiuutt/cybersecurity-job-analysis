@@ -1,0 +1,11 @@
+# 原始抓取缓存与未脱敏数据（体积大、含企业名与 URL，不入库）
+data/raw/html/
+data/raw/robots/
+data/raw/jd_raw.jsonl
+**/*.gguf
+*.otf
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+~$*

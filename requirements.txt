@@ -1,0 +1,19 @@
+# 采集与清洗
+requests>=2.31
+beautifulsoup4>=4.12
+lxml>=5.0
+PyYAML>=6.0
+
+# 分析与可视化
+pandas>=2.2
+numpy>=1.26
+matplotlib>=3.8
+scikit-learn>=1.4
+networkx>=3.2
+
+# 本地开源大模型推理（CPU）
+llama-cpp-python>=0.3.2
+
+# 报告导出（可选）
+markdown>=3.5
+python-docx>=1.1
