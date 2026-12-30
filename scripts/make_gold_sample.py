@@ -3,7 +3,7 @@
 """构造标注集抽样：按岗位族分层，固定种子，输出待标注文件。
 
 用法:
-    python scripts/make_gold_sample.py --n 50
+    python scripts/make_gold_sample.py --n 35
 输出:
     data/annotations/sample_for_annotation.jsonl  (doc_id/title/city/jd_text)
     data/annotations/sample_view.md               (人工阅读用的排版稿)
@@ -39,7 +39,7 @@ def stratum_of(title: str) -> str:
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--n", type=int, default=50)
+    ap.add_argument("--n", type=int, default=35)
     ap.add_argument("--seed", type=int, default=20261209)
     args = ap.parse_args()
 
